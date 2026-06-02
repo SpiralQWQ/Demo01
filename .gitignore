@@ -1,0 +1,61 @@
+# UE generated files
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+Platforms/
+Script/
+Build/
+
+# VS/Mac files
+.vs/
+*.sln
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.user
+*.VC.opendb
+*.xcodeproj
+*.xcworkspace
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Exclude everything except Course and its dependencies
+Content/AncientTreasures/
+Content/Cave/
+Content/Characters/
+Content/Dark_Knight/
+Content/Fantastic_Village_Pack/
+Content/FirstPerson/
+Content/FPWeapon/
+Content/ImportContent/
+Content/Interaction/
+Content/LevelPrototyping/
+Content/Low_Poly_Sci-Fi_Corridor/
+Content/Megascans/
+Content/Collections/
+Content/Developers/
+Content/Stylized_Spruce_Forest/
+Content/ThirdPerson/
+Content/Vehicles/
+Content/VehicleTemplate/
+Content/Track/
+Content/Blueprints/
+Content/StarterContent/
+
+# Exclude Maya source files
+Content/Course/Maya/
+
+# Exclude standalone files
+STZD_Spruce_Forest.png
+myde01.png
+_fix_descriptions.py
+_fix_desc.py
