@@ -54,6 +54,9 @@ Content/StarterContent/
 # Exclude Maya source files
 Content/Course/Maya/
 
+# README local display naming — hardlink aliases, not tracked
+READEME_*
+
 # Exclude standalone files
 STZD_Spruce_Forest.png
 myde01.png
