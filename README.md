@@ -21,6 +21,19 @@
 
 ---
 
+### Cave.umap 截图展示
+
+![cave_0](Screenshots/cave_0.jpg)
+*洞穴入口视角 — God Ray 从天窗投射，照亮中央金色跃马雕像*
+
+![cave_1](Screenshots/cave_1.jpg)
+*雕像侧面视角 — 体积光散射、水面倒影与 PBR 岩石材质细节*
+
+![cave_2](Screenshots/cave_2.jpg)
+*洞穴深处视角 — 全局光照多次反弹、冷色环境与暖色雕像的对比*
+
+---
+
 ## 蓝图体系
 
 ### 1. 角色系统
