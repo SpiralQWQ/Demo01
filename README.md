@@ -189,3 +189,21 @@ Demo01 5.7/Content/
 <p align="center">
   <img src="STZD_Spruce_Forest.png" width="600" alt="Stylized Spruce Forest">
 </p>
+
+---
+
+## 程序员日志
+
+### 2026.03 — 关卡搭建期
+打开 UE5 编辑器，从零搭建第一个关卡。最开始的困惑是「为什么我的球不会滚」——后来才理解 Chaos 物理引擎默认关闭了物理模拟。学会区分 Static Mesh 和 Physics Body 之间的关系后，第一个测试关卡跑起来了。学会了 BSP 灰盒快速原型——用几何体搭关卡骨架，再用 Static Mesh 替换精模。
+
+### 2026.04 — AI 行为树攻坚战
+决定给开放世界加敌人。最痛苦的环节不是写 Behavior Tree，而是理解「为什么 AI Controller 和 Pawn 是分离的」。看了三遍官方文档才明白：Controller 是"大脑"，Pawn 是"身体"，行为树只是决策工具。自定义 BT Task 用蓝图节点代替 C++ 编写，手动管理 Blackboard 变量的 Set/Get，经历了 N 次 AI 原地转圈后才懂得 NavMesh 需要提前 Bake。
+
+### 2026.05 — 动画蓝图融合作战
+引入 Dark Knight 资源包后，噩梦开始了。骨骼重定向、Blend Space 参数调优、Animation Montage 的 Slot 机制——每个概念都是新坑。状态机里一个条件判断写反了，角色就会一直处于「跳跃+攻击」的叠加态。解决方法是拆出最小可复现蓝图单独测试，再合并回主 AnimBP。
+
+### 2026.06 — 全景梳理与自动化
+回头整理项目时发现，自己已经写了 79 个蓝图却没有系统性的文档。于是搭建了 C++ BlueprintTopologyExporter 插件，通过 Python 脚本导出全部蓝图节点拓扑，配合 Claude Code 实现设计文档自动生成。不再靠"回头看"来回忆逻辑，而是靠数据驱动。
+
+**最大的收获**：理解了 UE5 不是"一个工具"，而是一套哲学——Controller 不该碰 Pawn 的内部状态、Interface 不该包含实现、物理驱动的游戏不该用 CharacterMovement。这些规则不是限制，是保护你不写出不可维护的代码。
